@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Additional styling for dark mode */
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
